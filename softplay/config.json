@@ -13,5 +13,6 @@
   "ticket_minutes": 10,
   "trial_minutes": 20,
   "trial_days": 3,
+  "error_sample_rate": 1.0,
   "disabled": []
 }
