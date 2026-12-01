@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="tr" class="no-js tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Oyun Parkı Dünyası · Playground World</title>
+<meta name="description" content="Küçük çocuklar için kocaman bir 3B oyun parkı: kaydıraklar, top havuzu, tren, hayvanat bahçesi, lunapark ve öğretici oyunlar. Reklam yok, veri toplanmaz, okuma gerekmez.">
+<meta name="theme-color" content="#06080C">
+<link rel="canonical" href="https://appcraftgames.com/playground-world/">
+<meta property="og:title" content="Oyun Parkı Dünyası · Playground World">
+<meta property="og:description" content="Kocaman bir 3B oyun parkı: kaydıraklar, top havuzu, tren, hayvanat bahçesi, lunapark ve öğretici oyunlar. Reklamsız.">
+<meta property="og:image" content="https://appcraftgames.com/assets/games/playground-world/zoo.jpg">
+<link rel="icon" href="../favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/studio.css">
+<style>
+  /* Playground World: the site's dark studio frame with the game's own candy
+     colours (pink, sky blue, sunny yellow) as the glow. */
+  .sp-hero{padding:150px 0 70px}
+  .sp-hero .aurora{opacity:.45}
+  .sp-head{display:grid; grid-template-columns:auto 1fr; gap:28px; align-items:center; margin-bottom:26px}
+  .sp-head img{width:120px; height:120px; border-radius:27%; box-shadow:0 20px 60px -12px rgba(255,110,180,.55), 0 0 0 1px rgba(255,255,255,.14)}
+  .sp-title{
+    font-size:clamp(42px, 7vw, 84px); line-height:.98; letter-spacing:-.04em; font-weight:850; margin:0;
+    background:linear-gradient(100deg, #FF8AC8 0%, #FFD35C 45%, #6FD3FF 100%);
+    -webkit-background-clip:text; background-clip:text; color:transparent;
+  }
+  @media (max-width:560px){.sp-head{grid-template-columns:1fr; gap:18px}.sp-head img{width:92px; height:92px}}
+
+  .sp-shots{display:grid; grid-template-columns:repeat(6, 1fr); gap:14px; margin:0; padding:0; list-style:none}
+  .sp-shots li{grid-column:span 2; margin:0}
+  .sp-shots li.big{grid-column:span 3}
+  .sp-shots img{width:100%; aspect-ratio:4/3; object-fit:cover; border-radius:18px; border:1px solid var(--line-2); background:var(--surface)}
+  .sp-shots figcaption{font-size:14px; color:var(--dim); margin-top:8px; font-weight:600}
+  @media (max-width:760px){.sp-shots{grid-template-columns:1fr 1fr}.sp-shots li,.sp-shots li.big{grid-column:span 1}.sp-shots li.big:first-child{grid-column:1 / -1}}
+  @media (max-width:420px){.sp-shots{grid-template-columns:1fr}.sp-shots li,.sp-shots li.big{grid-column:1 / -1}}
+
+  .sp-block{padding:72px 0 0}
+  .sp-block > .container > h2{font-size:clamp(28px, 4vw, 44px); letter-spacing:-.03em; line-height:1.1; margin:0 0 10px}
+  .sp-block > .container > p.sub{color:var(--dim); max-width:680px; margin:0 0 30px}
+
+  .sp-grid{display:grid; grid-template-columns:repeat(2, 1fr); gap:16px}
+  .sp-grid .card{padding:28px}
+  .sp-grid .card h3{font-size:21px}
+  .sp-grid .card ul{margin:10px 0 0; padding-left:20px; color:var(--dim); font-size:15.5px}
+  .sp-grid .card li{margin-bottom:4px}
+  .sp-grid .card li::marker{color:#FF8AC8}
+  @media (max-width:760px){.sp-grid{grid-template-columns:1fr}}
+
+  .sp-facts{display:grid; grid-template-columns:repeat(4, 1fr); gap:14px; margin:34px 0 0; padding:0; list-style:none}
+  .sp-facts li{border:1px solid var(--line); border-radius:16px; padding:18px 20px; background:var(--surface)}
+  .sp-facts b{display:block; font-size:30px; letter-spacing:-.03em; line-height:1.1}
+  .sp-facts span{font-size:12px; color:var(--dim); font-weight:600; text-transform:uppercase; letter-spacing:.1em}
+  @media (max-width:760px){.sp-facts{grid-template-columns:1fr 1fr}}
+
+  .sp-faq details{border:1px solid var(--line); border-radius:14px; background:var(--surface); margin-bottom:10px}
+  .sp-faq summary{cursor:pointer; padding:16px 20px; font-weight:700; list-style:none; display:flex; justify-content:space-between; gap:16px}
+  .sp-faq summary::-webkit-details-marker{display:none}
+  .sp-faq summary::after{content:"+"; color:#FFD35C; font-weight:800}
+  .sp-faq details[open] summary::after{content:"–"}
+  .sp-faq .body{padding:0 20px 18px; color:#B8C3CD; font-size:15.5px}
+  .sp-faq .body p:last-child{margin:0}
+
+  .sp-contact{margin:72px 0 110px; text-align:center}
+  .sp-contact .mail{font-size:clamp(22px, 3.4vw, 32px); color:var(--text); text-decoration:none; font-weight:800}
+  .sp-contact p{color:var(--dim)}
+  .sp-contact .chips{margin-top:22px}
+</style>
+</head>
+<body>
+
+<a class="skip" href="#main"><span lang="en">Skip to content</span><span lang="tr">İçeriğe geç</span></a>
+
+<header class="nav">
+  <div class="container">
+    <a class="logo" href="../" aria-label="AppCraft home">
+      <img src="../assets/logo-mark.png" alt="" width="34" height="34">
+      <span>App<b>Craft</b></span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="../#games"><span lang="en">Games</span><span lang="tr">Oyunlar</span></a></li>
+      <li><a href="#faq"><span lang="en">Support</span><span lang="tr">Destek</span></a></li>
+      <li><a href="privacy.html"><span lang="en">Privacy</span><span lang="tr">Gizlilik</span></a></li>
+    </ul>
+    <div class="langs" role="group" aria-label="Language">
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      <button type="button" data-lang="tr" aria-pressed="true">TR</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="page-hero sp-hero">
+    <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+    <div class="container">
+      <div class="sp-head">
+        <img src="../assets/games/playground-world/icon.png" alt="Playground World icon: a teddy bear and a toy train in a ball pit" width="512" height="512">
+        <div>
+          <ul class="tags" style="margin-bottom:14px">
+            <li class="tag keep">iOS &amp; Android</li>
+            <li class="tag dev"><span lang="en">Coming soon</span><span lang="tr">Yakında</span></li>
+            <li class="tag live"><span lang="en">No ads</span><span lang="tr">Reklamsız</span></li>
+          </ul>
+          <h1 class="sp-title"><span lang="tr">Oyun Parkı Dünyası</span><span lang="en">Playground World</span></h1>
+        </div>
+      </div>
+      <p class="lede" lang="en">A giant 3D play park for young children. They design their own character, then roam freely: slides, a ball pit, a super-fast train, a zoo, an aquarium, a funfair and tables full of learning games. A friendly narrator says everything out loud, so no reading is needed.</p>
+      <p class="lede" lang="tr">Küçük çocuklar için kocaman bir 3B oyun parkı. Çocuk kendi karakterini tasarlar, sonra özgürce gezer: kaydıraklar, top havuzu, süper hızlı tren, hayvanat bahçesi, akvaryum, lunapark ve öğretici oyunlarla dolu masalar. Sevimli bir anlatıcı her şeyi sesli söyler; okuma bilmek gerekmez.</p>
+      <ul class="sp-facts">
+        <li><b>12</b><span lang="en">Play areas</span><span lang="tr">Oyun alanı</span></li>
+        <li><b>8</b><span lang="en">Table games</span><span lang="tr">Masa oyunu</span></li>
+        <li><b>41</b><span lang="en">Hidden stickers</span><span lang="tr">Gizli çıkartma</span></li>
+        <li><b>0</b><span lang="en">Ads</span><span lang="tr">Reklam</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sp-block">
+    <div class="container">
+      <ul class="sp-shots">
+        <li class="big"><figure style="margin:0"><img src="../assets/games/playground-world/zoo.jpg" alt="The child's character next to penguins at the zoo, with giraffes and trees behind" width="1200" height="900" loading="lazy"><figcaption><span lang="en">Zoo: feed the animals, hear their sounds</span><span lang="tr">Hayvanat bahçesi: hayvanları besle, seslerini dinle</span></figcaption></figure></li>
+        <li class="big"><figure style="margin:0"><img src="../assets/games/playground-world/funfair.jpg" alt="A Ferris wheel and a carousel at the funfair" width="1200" height="900" loading="lazy"><figcaption><span lang="en">Funfair: Ferris wheel, carousel and more</span><span lang="tr">Lunapark: dönme dolap, atlıkarınca ve fazlası</span></figcaption></figure></li>
+        <li><figure style="margin:0"><img src="../assets/games/playground-world/train_ride.jpg" alt="Riding the super-fast train above the garden, with the Ferris wheel, the carousel and a bouncy castle below" width="1200" height="900" loading="lazy"><figcaption><span lang="en">Riding the train over the garden</span><span lang="tr">Trenle bahçenin üstünden</span></figcaption></figure></li>
+        <li><figure style="margin:0"><img src="../assets/games/playground-world/ferris.jpg" alt="The view over the funfair from the top of the Ferris wheel" width="1200" height="900" loading="lazy"><figcaption><span lang="en">The view from the Ferris wheel</span><span lang="tr">Dönme dolaptan manzara</span></figcaption></figure></li>
+        <li><figure style="margin:0"><img src="../assets/games/playground-world/icecream.jpg" alt="The ice-cream game: a sundae with scoops, sauce, a cherry and a wafer" width="1200" height="900" loading="lazy"><figcaption><span lang="en">Ice-cream game</span><span lang="tr">Dondurma oyunu</span></figcaption></figure></li>
+        <li><figure style="margin:0"><img src="../assets/games/playground-world/ballpit.jpg" alt="Thousands of colourful balls in the ball pit" width="1200" height="900" loading="lazy"><figcaption><span lang="en">Ball pit</span><span lang="tr">Top havuzu</span></figcaption></figure></li>
+        <li><figure style="margin:0"><img src="../assets/games/playground-world/train.jpg" alt="The train station with children on the train, slides behind" width="1200" height="900" loading="lazy"><figcaption><span lang="en">Train station and slides</span><span lang="tr">Tren istasyonu ve kaydıraklar</span></figcaption></figure></li>
+        <li><figure style="margin:0"><img src="../assets/games/playground-world/hall.jpg" alt="The play hall with signs to the slides, the train and the ball pit" width="1200" height="900" loading="lazy"><figcaption><span lang="en">The play hall</span><span lang="tr">Oyun salonu</span></figcaption></figure></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sp-block">
+    <div class="container">
+      <h2 lang="en">What's inside</h2>
+      <h2 lang="tr">İçinde neler var</h2>
+      <p class="sub" lang="en">No score, no losing, no timer. Exploring, moving and “wow!” moments.</p>
+      <p class="sub" lang="tr">Puan yok, kaybetmek yok, süre baskısı yok. Keşif, hareket ve “vay be!” anları var.</p>
+      <div class="sp-grid">
+        <div class="card">
+          <h3 lang="en">The play hall</h3><h3 lang="tr">Oyun salonu</h3>
+          <ul lang="en"><li>A super-fast train circling the hall</li><li>A climbing tower with giant slides and a zipline</li><li>A ball pit with thousands of balls</li><li>Giant soft bricks to stack and climb</li><li>A sand pit for digging and sandcastles</li></ul>
+          <ul lang="tr"><li>Salonun çevresinde dolaşan süper hızlı tren</li><li>Dev kaydıraklı tırmanma kulesi ve teleferik</li><li>Binlerce toplu top havuzu</li><li>Üst üste dizilip tırmanılan dev yumuşak tuğlalar</li><li>Kazıp kumdan kale yapılan kum havuzu</li></ul>
+        </div>
+        <div class="card">
+          <h3 lang="en">Outside</h3><h3 lang="tr">Dışarıda</h3>
+          <ul lang="en"><li>A garden with swings, a pond and butterflies</li><li>A zoo: feed the animals and learn about them</li><li>An aquarium full of sea creatures</li><li>A climbing centre</li><li>A funfair with a Ferris wheel and a carousel</li></ul>
+          <ul lang="tr"><li>Salıncaklı, gölet ve kelebekli bahçe</li><li>Hayvanat bahçesi: hayvanları besle, onları tanı</li><li>Deniz canlılarıyla dolu akvaryum</li><li>Tırmanma merkezi</li><li>Dönme dolaplı, atlıkarıncalı lunapark</li></ul>
+        </div>
+        <div class="card">
+          <h3 lang="en">Table games</h3><h3 lang="tr">Masa oyunları</h3>
+          <ul lang="en"><li>Drawing and colouring (pictures hang in the gallery)</li><li>Jigsaw puzzles and memory cards</li><li>Counting, shapes and patterns</li><li>A xylophone and an ice-cream maker</li></ul>
+          <ul lang="tr"><li>Resim ve boyama (resimler galeriye asılır)</li><li>Yapboz ve hafıza kartları</li><li>Sayma, şekiller ve örüntüler</li><li>Ksilofon ve dondurma yapma</li></ul>
+        </div>
+        <div class="card">
+          <h3 lang="en">Their own character</h3><h3 lang="tr">Kendi karakteri</h3>
+          <ul lang="en"><li>Girl or boy, skin tone, hair, clothes and accessories</li><li>A pet companion that follows them around</li><li>A sticker album: 41 stickers hidden across the park</li><li>Friendly tasks from Pofuduk the bear</li></ul>
+          <ul lang="tr"><li>Kız ya da erkek; ten rengi, saç, kıyafet ve aksesuar</li><li>Peşinden yürüyen evcil hayvan arkadaşı</li><li>Çıkartma albümü: parka saklanmış 41 çıkartma</li><li>Ayıcık Pofuduk'tan sesli görevler</li></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sp-block">
+    <div class="container">
+      <h2 lang="en">For parents</h2>
+      <h2 lang="tr">Ebeveynler için</h2>
+      <p class="sub" lang="en">Made to be safe to hand over.</p>
+      <p class="sub" lang="tr">Gönül rahatlığıyla eline verebilmeniz için.</p>
+      <div class="summary" style="margin-bottom:16px">
+        <div class="card">
+          <b lang="en">No ads, no data</b><b lang="tr">Reklam yok, veri yok</b>
+          <span lang="en">No ads, no accounts, no tracking. The game never asks for a name. Everything the child makes stays on the device.</span>
+          <span lang="tr">Reklam, hesap ve izleme yok. Oyun ad bile sormaz. Çocuğun yaptığı her şey cihazda kalır.</span>
+        </div>
+        <div class="card">
+          <b lang="en">Grown-ups only</b><b lang="tr">Yalnızca büyükler</b>
+          <span lang="en">Settings and purchases sit behind a parent check. Nothing in the game shows the child a price or nudges them to ask for one.</span>
+          <span lang="tr">Ayarlar ve satın alma bir ebeveyn kontrolünün arkasında. Oyun çocuğa hiçbir yerde fiyat göstermez, bir şey istemeye yönlendirmez.</span>
+        </div>
+        <div class="card">
+          <b lang="en">Growth report</b><b lang="tr">Gelişim karnesi</b>
+          <span lang="en">See which skills your child played with (numbers, patterns, memory, music…) and get a screen-free idea to try at home.</span>
+          <span lang="tr">Çocuğunuzun hangi becerilerle oynadığını (sayılar, örüntü, hafıza, müzik…) görün; evde deneyebileceğiniz ekransız bir öneri alın.</span>
+        </div>
+      </div>
+      <div class="card" style="padding:28px">
+        <h3 lang="en">Free to play, one purchase to unlock everything</h3>
+        <h3 lang="tr">Ücretsiz oynanır, tek alımla her şey açılır</h3>
+        <p lang="en">The play hall, the garden and the west yard are always open, along with drawing, jigsaws, memory and counting. Every day the child gets three free tickets to visit the zoo, the aquarium, the climbing centre or the funfair, or to ride the train and the zipline. A single one-time purchase, “Unlock Everything”, opens every area, game and outfit for good. No subscriptions, no ads. It can be restored on a new device, and on iOS it works with Family Sharing.</p>
+        <p lang="tr">Oyun salonu, bahçe ve batı avlusu; resim, yapboz, hafıza ve sayma oyunlarıyla birlikte hep açık. Çocuk her gün üç ücretsiz biletle hayvanat bahçesine, akvaryuma, tırmanma merkezine ya da lunaparka girebilir, trene ve teleferiğe binebilir. Tek seferlik “Tüm Kilitleri Aç” alımı bütün bölgeleri, oyunları ve kıyafetleri kalıcı olarak açar. Abonelik yok, reklam yok. Yeni cihazda geri yüklenebilir, iOS'ta Aile Paylaşımı ile çalışır.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sp-block" id="faq">
+    <div class="container">
+      <h2 lang="en">Questions</h2>
+      <h2 lang="tr">Sık sorulanlar</h2>
+      <p class="sub" lang="en">Write to us and a person reads it. Most answers are below.</p>
+      <p class="sub" lang="tr">Yazdığınızı bir insan okuyor. Yanıtların çoğu aşağıda.</p>
+
+      <div class="sp-faq" lang="en">
+        <details open><summary>How do I open the settings?</summary><div class="body"><p>Tap the gear on the main menu and answer the grown-up question. Settings hold sound, the narrator, graphics, the growth report and the purchase.</p></div></details>
+        <details><summary>What is a ticket?</summary><div class="body"><p>In the free version the child gets three tickets every day. One ticket opens a locked area for a while (20 minutes during the first three days, 10 minutes after that) or pays for one ride on the train or the zipline. The child spends a ticket only by pressing the ticket button. Unused tickets do not carry over; new ones arrive the next day.</p></div></details>
+        <details><summary>How do I restore my purchase?</summary><div class="body"><p>Settings › Unlock Everything › Restore purchases. Use the same Apple ID or Google account you bought with. On iOS, family members can use it through Family Sharing.</p></div></details>
+        <details><summary>The game feels slow or the phone gets warm.</summary><div class="body"><p>By default graphics are set to Automatic and adjust to the phone. On an older phone, choose Settings › Graphics › Smooth (Akıcı). The change fully applies the next time the game starts.</p></div></details>
+        <details><summary>Does it need the internet?</summary><div class="body"><p>No. The game works offline. When online it only checks for a new version and, if the game hits an error, sends an anonymous error report.</p></div></details>
+        <details><summary>Where is progress saved?</summary><div class="body"><p>On the device. There is no account, so the character, drawings and stickers do not move between devices, and deleting the app deletes them. The purchase itself is kept by Apple or Google and can be restored.</p></div></details>
+        <details><summary>Which devices are supported?</summary><div class="body"><p>iPhone and iPad with iOS 15 or later, and Android phones and tablets with Android 7 or later. Very old or low-memory devices may run slowly.</p></div></details>
+      </div>
+
+      <div class="sp-faq" lang="tr">
+        <details open><summary>Ayarları nasıl açarım?</summary><div class="body"><p>Ana menüdeki çarka dokunun ve büyükler için sorulan soruyu yanıtlayın. Ses, anlatıcı, grafik, gelişim karnesi ve satın alma ayarlarda.</p></div></details>
+        <details><summary>Bilet nedir?</summary><div class="body"><p>Ücretsiz sürümde çocuğa her gün üç bilet verilir. Bir bilet kilitli bir bölgeyi bir süreliğine açar (ilk üç gün 20 dakika, sonra 10 dakika) ya da trene veya teleferiğe bir biniş sağlar. Bilet yalnızca çocuk bilet düğmesine kendisi basınca harcanır. Kullanılmayan bilet ertesi güne geçmez; ertesi gün yenileri gelir.</p></div></details>
+        <details><summary>Satın alımımı nasıl geri yüklerim?</summary><div class="body"><p>Ayarlar › Tüm Kilitleri Aç › Satın alımları geri yükle. Satın aldığınız Apple kimliği ya da Google hesabıyla girin. iOS'ta aile üyeleri Aile Paylaşımı ile kullanabilir.</p></div></details>
+        <details><summary>Oyun yavaş ya da telefon ısınıyor.</summary><div class="body"><p>Grafik ayarı başlangıçta Otomatik'tir ve telefona göre kendini ayarlar. Eski bir telefonda Ayarlar › Grafik › Akıcı'yı seçin. Değişiklik oyun bir sonraki açılışta tam geçerli olur.</p></div></details>
+        <details><summary>İnternet gerekiyor mu?</summary><div class="body"><p>Hayır, oyun çevrimdışı çalışır. İnternet varsa yalnızca yeni sürüm olup olmadığına bakar ve oyunda bir hata olursa kimliksiz bir hata raporu gönderir.</p></div></details>
+        <details><summary>İlerleme nerede saklanıyor?</summary><div class="body"><p>Cihazda. Hesap olmadığı için karakter, çizimler ve çıkartmalar cihazlar arasında taşınmaz; uygulamayı silmek bunları da siler. Satın alımın kendisi Apple ya da Google'da kayıtlıdır ve geri yüklenebilir.</p></div></details>
+        <details><summary>Hangi cihazlarda çalışır?</summary><div class="body"><p>iOS 15 ve sonrası iPhone ve iPad'ler, Android 7 ve sonrası telefon ve tabletler. Çok eski ya da belleği az cihazlarda yavaş çalışabilir.</p></div></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="sp-contact">
+    <div class="container">
+      <p lang="en">Something not working? Please include your device model and what the child was doing.</p>
+      <p lang="tr">Bir şey çalışmıyor mu? Lütfen cihaz modelinizi ve çocuğun o an ne yaptığını yazın.</p>
+      <a class="mail" href="mailto:contact@appcraftgames.com?subject=Oyun%20Park%C4%B1%20D%C3%BCnyas%C4%B1">contact@appcraftgames.com</a>
+      <div class="chips">
+        <a href="privacy.html"><span lang="en">Privacy policy</span><span lang="tr">Gizlilik politikası</span></a>
+        <a href="../"><span lang="en">AppCraft</span><span lang="tr">AppCraft</span></a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="legal" style="margin-top:0; padding-top:0; border-top:0">
+      <p>© 2026 AppCraft · <a href="../"><span lang="en">Home</span><span lang="tr">Ana sayfa</span></a> · <a href="privacy.html"><span lang="en">Privacy</span><span lang="tr">Gizlilik</span></a></p>
+      <p lang="en">Playground World is not affiliated with Apple Inc. or Google LLC.</p>
+      <p lang="tr">Oyun Parkı Dünyası'nın Apple Inc. veya Google LLC ile bir bağlantısı yoktur.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/site.js"></script>
+</body>
+</html>
