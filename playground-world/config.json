@@ -10,8 +10,8 @@
     "min_build": 0,
     "store_url": "https://play.google.com/store/apps/details?id=com.appcraft.playgroundworld"
   },
-  "ticket_minutes": 10,
-  "trial_minutes": 20,
+  "ticket_minutes": 5,
+  "trial_minutes": 10,
   "trial_days": 3,
   "error_sample_rate": 1.0,
   "disabled": []
