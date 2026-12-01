@@ -23,7 +23,8 @@
   var saved;
   try { saved = localStorage.getItem('appcraft.lang'); } catch (e) {}
   if (!saved && (navigator.language || '').toLowerCase().indexOf('tr') === 0) saved = 'tr';
-  if (saved === 'tr') setLang('tr');
+  // Some pages start in Turkish (<html class="tr">); a saved choice wins either way.
+  if (saved === 'tr' || saved === 'en') setLang(saved);
 
   /* ----------------------------------------------------------------- nav */
   var nav = document.querySelector('.nav');
