@@ -14,6 +14,5 @@
   "trial_minutes": 10,
   "trial_days": 3,
   "error_sample_rate": 1.0,
-  "disabled": [],
-  "sale": { "until": "2026-12-31", "was": { "TRY": 249.99 } }
+  "disabled": []
 }
